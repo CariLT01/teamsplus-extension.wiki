@@ -1,4 +1,4 @@
-# Where is are the docs?
+# Where are the docs?
 
 The documentation is still being written. However, you can find the outdated documentation in HTML format within the extension.
 
