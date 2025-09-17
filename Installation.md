@@ -1,10 +1,22 @@
 ## How to Install
 
-1. **Download and open** the `.zip` file.
-2. Click **"Extract all"** to extract the contents.
-3. Open **Chrome** and go to `chrome://extensions`.
-4. In the top right, **toggle Developer mode** on.
-5. Click **"Load unpacked"**.
-6. Select the **extracted folder** (usually in your Downloads folder).
+1. **Download the extension**
+   - Download the `.zip` file from the [website](https://apiteamsplus.pythonanywhere.com) or from the GitHub [latest release](https://github.com/CariLT01/teamsplus-extension/releases/latest).
+   - Once downloaded, right-click the file and select **"Extract All…"** to extract its contents.
 
-Your extension should now be installed! If you have issues, please see the *Potential issues* page.
+2. **Open the browser extensions page**
+   - Open **Google Chrome** (or **Edge**).
+   - Navigate to `chrome://extensions` (or `edge://extensions` for Edge).
+
+3. **Enable Developer mode**
+   - In the top right corner of the page, toggle **Developer mode** on.
+
+4. **Load the extension**
+   - Click **"Load unpacked"**.
+   - Select the folder you extracted in Step 1 (usually in your Downloads folder).
+
+5. **Confirm installation**
+   - Your extension should now appear in the extensions list and be active.
+
+> [!NOTE]
+> If you encounter problems, please see the [Potential Issues](#potential-issues) section.
